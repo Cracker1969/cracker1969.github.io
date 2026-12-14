@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.bgradar.app",
-        "sha256_cert_fingerprints": ["CB:16:39:D4:4C:1E:63:01:BB:04:41:50:57:56:F8:16:67:92:2F:F0:16:13:0A:ED:C0:56:D0:E8:DA:2E:74:B8"]
-      }
-    }]
